@@ -1,0 +1,13 @@
+{
+  "input": "intermediate/origin_step2_normalized.js",
+  "output": "intermediate/origin_step3_renamed.js",
+  "renamedCount": 4369,
+  "residualTotal": 2,
+  "residualTop": [
+    [
+      "_0x45f85b",
+      2
+    ]
+  ],
+  "outSizeChars": 543442
+}

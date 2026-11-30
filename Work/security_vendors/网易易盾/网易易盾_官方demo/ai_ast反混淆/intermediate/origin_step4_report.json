@@ -1,0 +1,11 @@
+{
+  "input": "intermediate/origin_step3_renamed.js",
+  "output": "intermediate/origin_step4_semantic.js",
+  "boolFixed": 284,
+  "moduleArrayFound": true,
+  "moduleCount": 77,
+  "paramRenamed": 195,
+  "paramSkipped": 0,
+  "skipSamples": [],
+  "outSizeChars": 547176
+}

@@ -1,0 +1,17 @@
+{
+  "input": "source/original/origin.js",
+  "output": "intermediate/origin_step1_strings.js",
+  "decodeFnName": "a0_0x1e60",
+  "arrName": "a0_0x3d6e",
+  "arrLength": 1545,
+  "offset": 0,
+  "replaced": 4584,
+  "nonLiteral": 0,
+  "nonLiteralSamples": [],
+  "usedIdxCount": 1545,
+  "crossValidationMismatch": 0,
+  "removedFn": true,
+  "removedArr": true,
+  "residualRefs": 0,
+  "outSizeChars": 673493
+}

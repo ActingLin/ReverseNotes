@@ -14,8 +14,7 @@ from urllib.parse import urljoin
 from util import get_now, jsonp_handle, download_img, restore_image, get_slide_x, get_gt3_slide_track
 
 session = requests.Session(impersonate="chrome")
-session.headers[
-    'user-agent'] = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'
+session.headers['user-agent'] = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'
 
 # ===== 第一次请求 注册验证码 =====
 register_url = f'https://demos.geetest.com/gt/register-slide?t={get_now()}'

@@ -1,0 +1,10 @@
+{
+  "input": "intermediate/origin_step1_strings.js",
+  "output": "intermediate/origin_step2_normalized.js",
+  "numLiterals": 5882,
+  "strLiterals": 10791,
+  "dotAccess": 7102,
+  "skippedDot": 68,
+  "skippedSamples": [],
+  "outSizeChars": 627077
+}
